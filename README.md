@@ -82,7 +82,7 @@ npm start
 http://localhost:3000/
 ```
 
-## Hiring-ready strengths
+## Strengths of the project:
 
 This project showcases:
 
